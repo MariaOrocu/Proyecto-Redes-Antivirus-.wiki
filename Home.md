@@ -1,4 +1,4 @@
-### Description
+### Descripcion
 
  Elaborar un software de antivirus utilizando el lenguaje Python, el cual cuenta con una base de datos con las firmas de archivos (hash )que han sido detectados como peligrosos, de manera que se revisa cada patron de archivos y se verifica si se encuentra anteriormente registrado como potencial peligro para el sistema,si un archivo kkllega a coincidir con los datos se mueven a la zona de cuarentena para resguardar otros archivos del sistema.
  El escaneo de archivos se realiza de forma automatica y en tiempo real, de este modo escanea los archivos en el momento en que se reciben, además de esto se cuentan con escaneos programados o de forma manual.
