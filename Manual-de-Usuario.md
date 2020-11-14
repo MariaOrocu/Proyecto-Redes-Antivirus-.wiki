@@ -37,14 +37,20 @@ En la interfaz de nuestro cliente se nos dá dos opciones a realizar, un escaneo
 
 Si seleccionamos la opción de escanear la carpeta nos mostrará un filechooser donde elegiremos la carpeta y archivo que deseamos escanear.
 
+
 ![ESCANEOCARPETA](https://user-images.githubusercontent.com/37676810/99137138-36658880-25ee-11eb-92bd-4fc87f375055.png)
 
+
 Nos mostrará un mensaje si se dá el caso de que el archivo se encuentre contaminado.
+
 
 ![7SITIENEVIRUS](https://user-images.githubusercontent.com/37676810/99137140-382f4c00-25ee-11eb-9a91-22a2938ba418.png)
 
 
 Además de esto podemos verificar en el cmd de nuestro servidor las firmas de los archivos que se encuentran registrados y son comparados con nuestro archivo.
+
+
 ![CONTROLFIRMASSERVER](https://user-images.githubusercontent.com/37676810/99137141-3a91a600-25ee-11eb-9992-18fb6c23c460.png)
+
 
 Concluido este ya conocemos como manipular el software proporcionado.
