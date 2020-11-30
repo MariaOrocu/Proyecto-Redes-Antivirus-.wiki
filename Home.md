@@ -1,11 +1,11 @@
-### Descripción
+### Descripcion
 
-Es un servidor web utilizando Java como lenguaje de programación que utiliza los protocolos HTTP y HTTPS. El contenido que servirá de forma prioritaria será HTML, imágenes y CSS, y permite navegar en el sitio simple. La funcionalidad del servidor se probará usando cualquiera de los principales servidores web. La principal diferencia radica en que HTTPS realiza las comunicaciones de forma encriptada utilizando SSL.
+ Elaborar un software de antivirus utilizando el lenguaje Python, el cual cuenta con una base de datos con las firmas de archivos (hash )que han sido registrados y detectados como peligrosos, de manera que se revisa cada patron de archivos y se verifica si se encuentra anteriormente registrado como potencial peligro para el sistema,si un archivo llega a coincidir con los datos, se mueven a la zona de cuarentena para resguardar otros archivos del sistema ante una posible amenaza.
+ El escaneo de archivos se realiza de forma automatica y en tiempo real, de este modo escanea los archivos en el momento en que se reciben, además de esto se cuentan con escaneos programados o de forma manual.
 
 
 ## Objetivos
 
-* Crear correctamente un servidor http que utilice las páginas web determinadas.
-* Generar un archivo de seguridad SSL con el fin de conectarse de forma segura al servidor https.
-* Crear correctamente un servidor https que le permita navegar correctamente por medio del browser.
-* Editar con CSS las páginas web, además de agregar imágenes correctamente.
+* Crear una base de datos que cuente con las firmas de archivos marcados como peligrosos logrando con ello comparar firmas de futuros archivos que puedan estar contaminados.
+*  Utilizar el algoritmo md5 en el lenguaje python por medio de su libreria haslib para calcular las firmas de archivos.
+* Permitir que el cliente se conecte al servidor por medio de la interfaz del lenguaje python para tener con ello la base de datos con sus respectivas firmas y poder realizar nuevos registros.
